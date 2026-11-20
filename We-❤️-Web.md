@@ -80,7 +80,7 @@ Tekst in een andere taal
 menu opent met hover, moet zonder muis ook kunnen sluiten
 
 
-## 20-11-2026 Gastcollege Cyd Stumpel New Year New Portfolio
+## 20-11-2026 Gastcollege Cyd Stumpel New Year, New Portfolio
 - creative developer
 Matise design agency(bestaat niet meer) - lama lama
 Animatie gebruiken om een verhaal te vertellen.
