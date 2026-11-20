@@ -80,4 +80,28 @@ Tekst in een andere taal
 menu opent met hover, moet zonder muis ook kunnen sluiten
 
 
+## 20-11-2026 Gastcollege Cyd Stumpel New Year New Portfolio
+- creative developer
+Matise design agency(bestaat niet meer) - lama lama
+Animatie gebruiken om een verhaal te vertellen.
+
+
+Beginnen met screenshots van werk wat je ziet --> moodboard, om te helpen met op andere ideeën komen. 
+niet altijd web-dingen, ook grafische dingen. 
+Kleuren gebruiken voor "cases"
+foto gebruiken van het werk zelf of die gebruikt wordt in het werk, geen screenshots
+
+(css random)
+
+hoe zorg je ervoor dat het er minder AI-ig uitziet--> handtekeningen. 
+
+1 details element tegelijk open(tijdlijn?)
+matter.js
+rive --> svg animatie
+codepen om kennis eigen te maken.
+
+Zet alleen je beste werk op, niet al je werk.
+
+
+
 
